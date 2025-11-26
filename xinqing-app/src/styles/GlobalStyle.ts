@@ -24,7 +24,7 @@ export const GlobalStyle = createGlobalStyle`
     font-weight: ${theme.typography.fontWeight.normal};
     line-height: ${theme.typography.lineHeight.normal};
     color: ${theme.colors.text.primary};
-    background: ${theme.colors.gradient.primary};
+    background: #F36670;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     
